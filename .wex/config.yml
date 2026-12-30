@@ -1,0 +1,8 @@
+domain: symfony-agenda.wex
+global:
+  name: symfony-agenda
+  type: php-package
+  version: 1.0.0
+wex:
+  migration: 1
+  version: 6.0.192
